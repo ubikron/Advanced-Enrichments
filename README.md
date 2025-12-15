@@ -751,7 +751,7 @@ Click "Reset to deafault" to undo all changes you have made to enrichments (incl
 | 🔑 🆓 💰 Dehashed - Search Password by Hash | hash |  | https://app.dehashed.com/search?q={value} |
 | Ghunt - Gmail Account By Login Info | email-address  |  | https://gmail-osint.activetk.jp/{value:userFromEmail} |
 | Amazon - search books | ISBN Number |  | https://www.amazon.com/s?i=stripbooks&rh=p_66%3A{value:stripPunct}&s=relevancerank&Adv-Srch-Books-Submit.x=22&Adv-Srch-Books-Submit.y=12&unfiltered=1&ref=sr_adv_b |
-
+| Hudson Rock | email-address | Infostealer infection intelligence |  https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-email?email={value}
 
 -----
 
