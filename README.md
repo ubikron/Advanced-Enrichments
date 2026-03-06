@@ -758,7 +758,6 @@ Click "Reset to deafault" to undo all changes you have made to enrichments (incl
 
 # Our other repositories
 
-[Ubikron Advanced Enrichments](https://github.com/ubikron/Advanced-Enrichments)  
 [Awesome AI OSINT](https://github.com/ubikron/Awesome-AI-OSINT)  
 [Awesome OSINT Chrome Extensions](https://github.com/ubikron/awesome-osint-chrome-extensions)  
 [OSINT People](https://github.com/ubikron/OSINT-People)  
